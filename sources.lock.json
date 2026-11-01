@@ -1,0 +1,19 @@
+{
+  "char_classifier_weights.zip": {
+    "name": "char_classifier_weights.zip",
+    "repo": "dariyooo/DaKanji-Single-Kanji-Recognition",
+    "asset": "char_classifier_weights.zip",
+    "kind": "github-release-asset",
+    "version": "v2.0",
+    "sha256": "10fb0fafb330532c5ff385a4a79aacb51b8e0133d21bf146973f568521be0fa5"
+  },
+  "fonts.zip": {
+    "name": "fonts.zip",
+    "repo": "dariyooo/DaKanji-Single-Kanji-Recognition",
+    "path": "fonts/fonts.zip",
+    "branch": "master",
+    "kind": "github-file",
+    "version": "ea7764841fa8f2d80aa2336a98011121b0343890",
+    "sha256": "66449b6d3d92350cfffa6553c882593e35114cfa6a73d353ca7841be6098297d"
+  }
+}
