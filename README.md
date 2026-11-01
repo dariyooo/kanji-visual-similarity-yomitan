@@ -1,6 +1,6 @@
 # kanji-visual-similarity-yomitan
 
-Visually similar kanji (look-alikes) for Yomitan and DaLang, computed with the DaKanji recognition CNN.
+Visually similar kanji (look-alikes) for Yomitan and DaKanji, computed with the DaKanji recognition CNN.
 
 Each kanji gets up to 10 look-alikes as a `similar` stat, e.g. `["口","","","",[],{"similar":"囗 曰 日 凵 匚 回 匸 冂 目 巨"}]`.
 The similarity is purely visual and independent of shared components, it is meant to be installed alongside a kanji dictionary like KANJIDIC.
