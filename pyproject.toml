@@ -5,7 +5,11 @@ description = "Visually similar kanji (look-alikes) computed from the DaKanji re
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "char-recognition",
     "dalang-dict-utils",
+    "pillow>=10",
+    "torch>=2.4",
+    "torchvision>=0.19",
 ]
 
 [dependency-groups]
@@ -20,6 +24,16 @@ package = false
 
 [tool.uv.sources]
 dalang-dict-utils = { git = "https://github.com/dariyooo/dalang-dict-utils", tag = "v0.2.7" }
+# Model code of the DaKanji recognition CNN, the weights are fetched from its release (see build.py)
+char-recognition = { git = "https://github.com/dariyooo/DaKanji-Single-Kanji-Recognition", rev = "b83f513" }
+# CPU only builds on Linux (CI), the default Linux wheels pull in several GB of CUDA libraries
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+torchvision = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
 
 [tool.ruff]
 line-length = 120
