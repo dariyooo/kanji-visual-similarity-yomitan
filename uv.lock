@@ -672,8 +672,8 @@ wheels = [
 
 [[package]]
 name = "dalang-dict-utils"
-version = "0.2.7"
-source = { git = "https://github.com/dariyooo/dalang-dict-utils?tag=v0.2.7#a1141237e84ddfd16eea5ce2d4c847314e7c0455" }
+version = "0.3.3"
+source = { git = "https://github.com/dariyooo/dalang-dict-utils?tag=v0.3.3#5d57e587394dedc1ccb5e3daa32c03235ebc2ba2" }
 dependencies = [
     { name = "jsonschema" },
 ]
@@ -1242,7 +1242,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "char-recognition", git = "https://github.com/dariyooo/DaKanji-Single-Kanji-Recognition?rev=b83f513" },
-    { name = "dalang-dict-utils", git = "https://github.com/dariyooo/dalang-dict-utils?tag=v0.2.7" },
+    { name = "dalang-dict-utils", git = "https://github.com/dariyooo/dalang-dict-utils?tag=v0.3.3" },
     { name = "pillow", specifier = ">=10" },
     { name = "torch", marker = "sys_platform != 'linux'", specifier = ">=2.4" },
     { name = "torch", marker = "sys_platform == 'linux'", specifier = ">=2.4", index = "https://download.pytorch.org/whl/cpu" },
@@ -2770,7 +2770,7 @@ name = "pyzmq"
 version = "27.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cffi", marker = "implementation_name == 'pypy'" },
+    { name = "cffi", marker = "implementation_name == 'pypy' and sys_platform != 'emscripten'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/e7/8d/5b3d5631c2f4b4b8862f64cd0c9eb777b5710eeb5125b4be8dd0a200a4c0/pyzmq-27.2.0.tar.gz", hash = "sha256:54d4259d1bfae24ecdb5ca79f7acc2eac6c286a02d6a0ae617797cb45f0726d3", size = 292316, upload-time = "2026-08-20T19:08:21.19Z" }
 wheels = [

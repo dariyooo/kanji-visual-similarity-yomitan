@@ -23,7 +23,7 @@ dev = [
 package = false
 
 [tool.uv.sources]
-dalang-dict-utils = { git = "https://github.com/dariyooo/dalang-dict-utils", tag = "v0.2.7" }
+dalang-dict-utils = { git = "https://github.com/dariyooo/dalang-dict-utils", tag = "v0.3.3" }
 # Model code of the DaKanji recognition CNN, the weights are fetched from its release (see build.py)
 char-recognition = { git = "https://github.com/dariyooo/DaKanji-Single-Kanji-Recognition", rev = "b83f513" }
 # CPU only builds on Linux (CI), the default Linux wheels pull in several GB of CUDA libraries
@@ -38,6 +38,8 @@ explicit = true
 [tool.ruff]
 line-length = 120
 target-version = "py312"
+# Vendored third-party code stays as it was copied
+extend-exclude = ["vendored_sources"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
