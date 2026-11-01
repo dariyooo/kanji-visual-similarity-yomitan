@@ -1,0 +1,12 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v0.2.7
+_src_path: gh:dariyooo/dalang-dict-utils
+dalang_dict_utils_tag: v0.2.7
+description: Visually similar kanji (look-alikes) computed from the DaKanji recognition
+    CNN
+github_owner: dariyooo
+module_name: kanji_visual_similarity
+python_version: '3.12'
+repo_name: kanji-visual-similarity-yomitan
+source_updates: true
+update_cron: 0 4 * * 1
