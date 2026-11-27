@@ -23,7 +23,7 @@ dev = [
 package = false
 
 [tool.uv.sources]
-dalang-dict-utils = { git = "https://github.com/dariyooo/dalang-dict-authoring", tag = "v0.4.2" }
+dalang-dict-utils = { git = "https://github.com/dariyooo/dalang-dict-authoring", tag = "v0.5.0" }
 # Model code of the DaKanji recognition CNN, the weights are fetched from its release (see build.py)
 char-recognition = { git = "https://github.com/dariyooo/DaKanji-Single-Kanji-Recognition", rev = "b83f513" }
 # CPU only builds on Linux (CI), the default Linux wheels pull in several GB of CUDA libraries
