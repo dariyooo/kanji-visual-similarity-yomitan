@@ -1,6 +1,6 @@
 # Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
 _commit: v0.3.3
-_src_path: gh:dariyooo/dalang-dict-utils
+_src_path: gh:dariyooo/dalang-dict-authoring
 dalang_dict_utils_tag: v0.3.3
 description: Visually similar kanji (look-alikes) computed from the DaKanji recognition
     CNN
